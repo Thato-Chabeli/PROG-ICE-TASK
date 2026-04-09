@@ -1,0 +1,14 @@
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\bin\Debug\net10.0\CampusManagementSystem.exe
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\bin\Debug\net10.0\CampusManagementSystem.deps.json
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\bin\Debug\net10.0\CampusManagementSystem.runtimeconfig.json
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\bin\Debug\net10.0\CampusManagementSystem.dll
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\bin\Debug\net10.0\CampusManagementSystem.pdb
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\obj\Debug\net10.0\CampusManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\obj\Debug\net10.0\CampusManagementSystem.AssemblyInfoInputs.cache
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\obj\Debug\net10.0\CampusManagementSystem.AssemblyInfo.cs
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\obj\Debug\net10.0\CampusManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\obj\Debug\net10.0\CampusManagementSystem.dll
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\obj\Debug\net10.0\refint\CampusManagementSystem.dll
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\obj\Debug\net10.0\CampusManagementSystem.pdb
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\obj\Debug\net10.0\CampusManagementSystem.genruntimeconfig.cache
+C:\Users\user\Downloads\PROG Ice Task\CampusManagementSystem\obj\Debug\net10.0\ref\CampusManagementSystem.dll
